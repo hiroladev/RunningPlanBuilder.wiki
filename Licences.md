@@ -14,7 +14,8 @@ https://lauftipps.ch
 https://github.com/hiroladev/sports-library
 
 * JavaFX - An open source, next generation client application platform for desktop, mobile and embedded systems built on Java. \
-https://openjfx.io/
+https://openjfx.io/ \
+https://github.com/openjdk/jfx/blob/master/LICENSE
 
 * tinylog - Simplify your logging with tinylog\
 https://github.com/tinylog-org/tinylog/blob/v2.5/license.txt
