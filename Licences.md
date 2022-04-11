@@ -1,0 +1,26 @@
+**This app is free software, licensed according to the AGPL version 3**\
+https://www.gnu.org/licenses/agpl-3.0.de.html
+
+**Exclusion of any warranty**\
+There is no guarantee for damage of any kind that may result from use.\
+Especially for damage to health due to use in sporting activities.
+
+**This application uses the following (third party) libraries and materials:**
+
+* Running plans from Lauftipps - The big running portal\
+https://lauftipps.ch
+
+* sports-library - A library for sporty activities Java and Android apps.\
+https://github.com/hiroladev/sports-library
+
+* tinylog - Simplify your logging with tinylog\
+https://github.com/tinylog-org/tinylog/blob/v2.5/license.txt
+
+* Jackson has been known as "the Java JSON library"\
+https://github.com/FasterXML/jackson\
+https://github.com/FasterXML/jackson-databind/blob/2.14/LICENSE
+
+* Apache\
+Apache Commons IO is a library of utilities to assist with developing IO functionality.\
+https://commons.apache.org/proper/commons-io/\
+https://www.apache.org/licenses/LICENSE-2.0\
