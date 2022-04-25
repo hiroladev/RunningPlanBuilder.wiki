@@ -13,8 +13,8 @@ https://lauftipps.ch
 * sportsapplications - A library for sporty activities Java and Android apps.\
 https://github.com/hiroladev/sportsapplications
 
-* JavaFX - An open source, next generation client application platform for desktop, mobile and embedded systems built on Java. \
-https://openjfx.io/ \
+* JavaFX - An open source, next generation client application platform for desktop, mobile and embedded systems built on Java.\
+https://openjfx.io/\
 https://github.com/openjdk/jfx/blob/master/LICENSE
 
 * tinylog - Simplify your logging with tinylog\
