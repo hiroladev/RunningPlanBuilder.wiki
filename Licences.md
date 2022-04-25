@@ -10,8 +10,8 @@ Especially for damage to health due to use in sporting activities.
 * Running plans from Lauftipps - The big running portal\
 https://lauftipps.ch
 
-* sports-library - A library for sporty activities Java and Android apps.\
-https://github.com/hiroladev/sports-library
+* sportsapplications - A library for sporty activities Java and Android apps.\
+https://github.com/hiroladev/sportsapplications
 
 * JavaFX - An open source, next generation client application platform for desktop, mobile and embedded systems built on Java. \
 https://openjfx.io/ \
