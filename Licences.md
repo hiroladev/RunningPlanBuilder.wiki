@@ -21,7 +21,7 @@ https://github.com/openjdk/jfx/blob/master/LICENSE
 https://github.com/tinylog-org/tinylog/blob/v2.5/license.txt
 
 * Jackson has been known as "the Java JSON library"\
-https://github.com/FasterXML/jackson\
+https://github.com/FasterXML/jackson \
 https://github.com/FasterXML/jackson-databind/blob/2.14/LICENSE
 
 * Apache\
