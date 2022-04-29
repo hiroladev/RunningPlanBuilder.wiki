@@ -10,14 +10,17 @@ Especially for damage to health due to use in sporting activities.
 * Running plans from Lauftipps - The big running portal\
 https://lauftipps.ch
 
-* sportsapplications - A library for Java and Android apps.\
+* sportsapplications\
+A library for Java and Android apps.\
 https://github.com/hiroladev/sportsapplications
 
-* JavaFX - An open source, next generation client application platform for desktop, mobile and embedded systems built on Java.\
+* JavaFX\
+An open source, next generation client application platform for desktop, mobile and embedded systems built on Java.\
 https://openjfx.io/\
 https://github.com/openjdk/jfx/blob/master/LICENSE
 
-* tinylog - Simplify your logging with tinylog\
+* tinylog\
+Simplify your logging with tinylog\
 https://github.com/tinylog-org/tinylog/blob/v2.5/license.txt
 
 * Jackson has been known as "the Java JSON library"\
