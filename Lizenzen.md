@@ -28,3 +28,7 @@ https://github.com/FasterXML/jackson-databind/blob/2.14/LICENSE
 Apache Commons IO is a library of utilities to assist with developing IO functionality.\
 https://commons.apache.org/proper/commons-io/\
 https://www.apache.org/licenses/LICENSE-2.0\
+
+* Bilder von Pixabay\
+Beeindruckende kostenlose & lizenzfreie Bilder\
+https://pixabay.com/de/vectors/webseite-baumeister-design-6317571
