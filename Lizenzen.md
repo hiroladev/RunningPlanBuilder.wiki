@@ -13,19 +13,23 @@ https://lauftipps.ch
 * sportsapplications - Eine Bibliothek für Java- und Android-Apps.\
 https://github.com/hiroladev/sportsapplications
 
-* JavaFX - An open source, next generation client application platform for desktop, mobile and embedded systems built on Java.\
+* JavaFX\
+Eine Open-Source-Client-Anwendungsplattform der nächsten Generation für Desktop-, mobile und eingebettete Systeme, die auf Java basiert.\
 https://openjfx.io/\
 https://github.com/openjdk/jfx/blob/master/LICENSE
 
-* tinylog - Simplify your logging with tinylog\
+* tinylog\
+Vereinfachen Sie Ihre Protokollierung mit tinylog.\
 https://github.com/tinylog-org/tinylog/blob/v2.5/license.txt
 
-* Jackson has been known as "the Java JSON library"\
+* Jackson\
+Bekannt als DIE Java JSON Bibliothek\
 https://github.com/FasterXML/jackson \
 https://github.com/FasterXML/jackson-databind/blob/2.14/LICENSE
 
 * Apache\
-Apache Commons IO is a library of utilities to assist with developing IO functionality.\
+Apache\
+Commons IO ist eine Bibliothek von Dienstprogrammen zur Unterstützung bei der Entwicklung von IO-Funktionen.\
 https://commons.apache.org/proper/commons-io/\
 https://www.apache.org/licenses/LICENSE-2.0\
 
